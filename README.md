@@ -28,6 +28,7 @@ Regional Performance
 Monthly Sales Trend
 
 Skills Demonstrated
+
 Data Cleaning
 Data Analysis
 Dashboard Design
